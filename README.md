@@ -167,3 +167,11 @@ Corrections are welcome. Please open an issue with a link to the vendor page sho
 ## License
 
 MIT
+
+---
+
+## Want it built for you?
+
+**Thrive Media** designs and launches done-for-you websites, CRM pipelines, and AI/SEO systems. If you would rather not set up and migrate the stack yourself, [book a free strategy call with Thrive Media](https://thrivemedia.co/contact?utm_source=github&utm_medium=readme&utm_campaign=diy-to-dfy).
+
+*Thrive Media is the author Chris Lewis's agency. This is a separate done-for-you offer; the affiliate disclosure above still applies to the software links in this guide.*
