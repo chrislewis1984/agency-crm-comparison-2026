@@ -158,7 +158,7 @@ Agencies serving local and service businesses with SMS, booking, funnels and rev
 - systeme.io pricing: https://systeme.io/pricing?sa=sa02894218973b0f47f4ea04bdcbbbc5ec435b3731
 - HubSpot pricing: https://www.hubspot.com/pricing/marketing and https://www.hubspot.com/pricing/crm
 - ActiveCampaign pricing: https://www.activecampaign.com/pricing
-- Kartra pricing: https://kartra.com/plans-and-pricing/
+- Kartra pricing: <a href="https://go.kartra.com/idxiaroxejdj-24yisg" rel="sponsored noopener" target="_blank">https://go.kartra.com/idxiaroxejdj-24yisg</a>
 
 ## Contributing
 
